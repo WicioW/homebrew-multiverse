@@ -1,6 +1,6 @@
 cask "multiverse" do
-  version "0.1.24"
-  sha256 "0743f835d25e43c8e0a018027959d0d8f0cf117e28ea83f5de1971717e173843"
+  version "0.1.25"
+  sha256 "ad59a0957c80691287f189ac9c826c15eb915ac6f4e4779e56ad729386c14608"
 
   url "https://github.com/WicioW/multiverse/releases/download/v#{version}/Multiverse-#{version}.dmg"
   name "Multiverse"
